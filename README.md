@@ -45,7 +45,7 @@ Alongside my current role, I am building skills in **Python automation, Java bac
 | [**sla-ticket-analyzer**](https://github.com/krishna-roria/sla-ticket-analyzer) | Python tool that analyzes SLA ticket data and highlights breaches, ageing, and trends. |
 | [**service-health-checker**](https://github.com/krishna-roria/service-health-checker) | Monitors the health and availability of services and reports their status. |
 | [**log-file-analyzer**](https://github.com/krishna-roria/log-file-analyzer) | CLI tool to parse log files, count errors, and surface the most frequent issues. |
-| [**expense-tracker-api**](https://github.com/krishna-roria/expense-tracker-api) | REST API to create, track, and manage personal expenses. |
+| [**expense-tracker-api**](https://github.com/krishna-roria/expense-tracker-api) | Python expense tracker with JSON storage, category filtering, and monthly summaries. |
 
 ---
 
